@@ -6,6 +6,16 @@ KeM-DRP is a cutting-edge deep learning framework that integrates multi-modal cl
 
 ---
 
+## 🌐 Web-based Platform
+
+A web-based platform has been developed to improve the usability of KeM-DRP. The platform allows users to upload multimodal patient records and automatically performs modality parsing, feature encoding, multimodal fusion, and treatment response prediction.
+
+Current webserver access:
+
+[http://www.iris-onco.cloud](http://www.iris-onco.cloud)
+
+To ensure long-term accessibility, the latest webserver address and usage instructions will be maintained in this GitHub repository.
+
 ### ✔ Prerequisites
 
 - Python ≥ 3.8  
